@@ -1,0 +1,573 @@
+{
+	"info": {
+		"name": "Examples",
+		"description": "Here is examples for testing API in HW 3.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "PostWork",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"description": "Файл, загружаемый студентом",
+							"type": "file",
+							"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test0.txt"
+						},
+						{
+							"key": "studentName",
+							"value": "Тестов Тест0",
+							"description": "ФИО студента",
+							"type": "default"
+						},
+						{
+							"key": "workNum",
+							"value": "1",
+							"description": "Номер работы",
+							"type": "default"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:5000/submissions",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"submissions"
+					]
+				},
+				"description": "**Загрузка работы**\n\nСтудент указывает своё имя, номер работы и загружает файл с работой."
+			},
+			"response": [
+				{
+					"name": "PostExample_0",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"description": "Файл, загружаемый студентом",
+									"type": "file",
+									"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test0.txt"
+								},
+								{
+									"key": "studentName",
+									"value": "Тестов Тест0",
+									"description": "ФИО студента",
+									"type": "default"
+								},
+								{
+									"key": "workNum",
+									"value": "1",
+									"description": "Номер работы",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/submissions",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"submissions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "224"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 01:27:23 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"workId\": 1,\n    \"isPlagiarism\": false,\n    \"cloudUrl\": \"https://quickchart.io/wordcloud?text=one two two three three three four four four four five five five five five six six six six six six seven seven seven seven seven seven seven\"\n}"
+				},
+				{
+					"name": "PostExample_1",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"description": "Файл, загружаемый студентом",
+									"type": "file",
+									"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test1.txt"
+								},
+								{
+									"key": "studentName",
+									"value": "Тестов Тест1",
+									"description": "ФИО студента",
+									"type": "default"
+								},
+								{
+									"key": "workNum",
+									"value": "1",
+									"description": "Номер работы",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/submissions",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"submissions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "214"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 01:27:26 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"workId\": 2,\n    \"isPlagiarism\": false,\n    \"cloudUrl\": \"https://quickchart.io/wordcloud?text=one one one one one one one two two two two two two three three three three three four four four four five five five six six seven\"\n}"
+				},
+				{
+					"name": "PostExample_2",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"description": "Файл, загружаемый студентом",
+									"type": "file",
+									"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test2.txt"
+								},
+								{
+									"key": "studentName",
+									"value": "Тестов Тест2",
+									"description": "ФИО студента",
+									"type": "default"
+								},
+								{
+									"key": "workNum",
+									"value": "1",
+									"description": "Номер работы",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/submissions",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"submissions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "223"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 01:27:28 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"workId\": 3,\n    \"isPlagiarism\": true,\n    \"cloudUrl\": \"https://quickchart.io/wordcloud?text=one two two three three three four four four four five five five five five six six six six six six seven seven seven seven seven seven seven\"\n}"
+				},
+				{
+					"name": "PostExample_3",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"description": "Файл, загружаемый студентом",
+									"type": "file",
+									"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test3.txt"
+								},
+								{
+									"key": "studentName",
+									"value": "Тестов Тест3",
+									"description": "ФИО студента",
+									"type": "default"
+								},
+								{
+									"key": "workNum",
+									"value": "1",
+									"description": "Номер работы",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/submissions",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"submissions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "213"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 01:27:30 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"workId\": 4,\n    \"isPlagiarism\": true,\n    \"cloudUrl\": \"https://quickchart.io/wordcloud?text=one one one one one one one two two two two two two three three three three three four four four four five five five six six seven\"\n}"
+				},
+				{
+					"name": "PostExample_4",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"description": "Файл, загружаемый студентом",
+									"type": "file",
+									"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test4.txt"
+								},
+								{
+									"key": "studentName",
+									"value": "Тестов Тест4",
+									"description": "ФИО студента",
+									"type": "default"
+								},
+								{
+									"key": "workNum",
+									"value": "1",
+									"description": "Номер работы",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/submissions",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"submissions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "97"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 01:27:33 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"workId\": 5,\n    \"isPlagiarism\": false,\n    \"cloudUrl\": \"https://quickchart.io/wordcloud?text=Nothing here!\"\n}"
+				},
+				{
+					"name": "PostExample_5",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"description": "Файл, загружаемый студентом",
+									"type": "file",
+									"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test5.txt"
+								},
+								{
+									"key": "studentName",
+									"value": "Тестов Тест5",
+									"description": "ФИО студента",
+									"type": "default"
+								},
+								{
+									"key": "workNum",
+									"value": "1",
+									"description": "Номер работы",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/submissions",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"submissions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "213"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 01:27:35 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"workId\": 6,\n    \"isPlagiarism\": true,\n    \"cloudUrl\": \"https://quickchart.io/wordcloud?text=one one one one one one one two two two two two two three three three three three four four four four five five five six six seven\"\n}"
+				},
+				{
+					"name": "PostExample_6",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"description": "Файл, загружаемый студентом",
+									"type": "file",
+									"src": "/C:/Users/Admin/source/repos/KPO_HW_3/test_files/test6.txt"
+								},
+								{
+									"key": "studentName",
+									"value": "Тестов Тест6",
+									"description": "ФИО студента",
+									"type": "default"
+								},
+								{
+									"key": "workNum",
+									"value": "1",
+									"description": "Номер работы",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/submissions",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"submissions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "212"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 01:27:36 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"workId\": 7,\n    \"isPlagiarism\": false,\n    \"cloudUrl\": \"https://quickchart.io/wordcloud?text=В данном тестовом файле проверяем в том числе и работу русского языка.\"\n}"
+				}
+			]
+		},
+		{
+			"name": "GetReports",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/works/1/reports",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"works",
+						"1",
+						"reports"
+					]
+				},
+				"description": "**Получить отчет по номеру работы**\n\nПреподаватель получает отчёт по номеру работы в формате json."
+			},
+			"response": [
+				{
+					"name": "GetExample",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/works/1/reports",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"works",
+								"1",
+								"reports"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Length",
+							"value": "2904"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 02:56:47 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"Id\": 1,\n        \"StudentName\": \"Тестов Тест0\",\n        \"Status\": \"Completed\",\n        \"IsPlagiarism\": false,\n        \"AnalyzedAt\": \"2025-12-14T02:55:54.3056311\",\n        \"CloudUrl\": \"https://quickchart.io/wordcloud?text=one two two three three three four four four four five five five five five six six six six six six seven seven seven seven seven seven seven\"\n    },\n    {\n        \"Id\": 2,\n        \"StudentName\": \"Тестов Тест1\",\n        \"Status\": \"Completed\",\n        \"IsPlagiarism\": false,\n        \"AnalyzedAt\": \"2025-12-14T02:56:00.3117315\",\n        \"CloudUrl\": \"https://quickchart.io/wordcloud?text=one one one one one one one two two two two two two three three three three three four four four four five five five six six seven\"\n    },\n    {\n        \"Id\": 3,\n        \"StudentName\": \"Тестов Тест2\",\n        \"Status\": \"Completed\",\n        \"IsPlagiarism\": true,\n        \"AnalyzedAt\": \"2025-12-14T02:56:08.7814495\",\n        \"CloudUrl\": \"https://quickchart.io/wordcloud?text=one two two three three three four four four four five five five five five six six six six six six seven seven seven seven seven seven seven\"\n    },\n    {\n        \"Id\": 4,\n        \"StudentName\": \"Тестов Тест3\",\n        \"Status\": \"Completed\",\n        \"IsPlagiarism\": true,\n        \"AnalyzedAt\": \"2025-12-14T02:56:15.7685909\",\n        \"CloudUrl\": \"https://quickchart.io/wordcloud?text=one one one one one one one two two two two two two three three three three three four four four four five five five six six seven\"\n    },\n    {\n        \"Id\": 5,\n        \"StudentName\": \"Тестов Тест4\",\n        \"Status\": \"Completed\",\n        \"IsPlagiarism\": false,\n        \"AnalyzedAt\": \"2025-12-14T02:56:22.5967903\",\n        \"CloudUrl\": \"https://quickchart.io/wordcloud?text=Nothing here!\"\n    },\n    {\n        \"Id\": 6,\n        \"StudentName\": \"Тестов Тест5\",\n        \"Status\": \"Completed\",\n        \"IsPlagiarism\": true,\n        \"AnalyzedAt\": \"2025-12-14T02:56:28.5208132\",\n        \"CloudUrl\": \"https://quickchart.io/wordcloud?text=one one one one one one one two two two two two two three three three three three four four four four five five five six six seven\"\n    },\n    {\n        \"Id\": 7,\n        \"StudentName\": \"Тестов Тест6\",\n        \"Status\": \"Completed\",\n        \"IsPlagiarism\": false,\n        \"AnalyzedAt\": \"2025-12-14T02:56:34.5850264\",\n        \"CloudUrl\": \"https://quickchart.io/wordcloud?text=В данном тестовом файле проверяем в том числе и работу русского языка.\"\n    }\n]"
+				}
+			]
+		}
+	]
+}

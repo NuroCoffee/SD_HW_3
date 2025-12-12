@@ -1,0 +1,51 @@
+services:
+  storing:
+    build:
+      context: ./FileStoringService
+      dockerfile: storing.dockerfile
+    ports:
+      - "5065:80"
+    volumes:
+      - uploads:/app/uploads
+    networks:
+      - app-network
+    environment:
+      - ASPNETCORE_URLS=http://+:80
+  
+  analysis:
+    build:
+      context: ./FileAnalysisService
+      dockerfile: analysis.dockerfile
+    ports:
+      - "5145:80"
+    volumes:
+      - uploads:/app/uploads
+      - db:/data
+    networks:
+      - app-network
+    depends_on:
+      - storing
+    environment:
+      - ASPNETCORE_URLS=http://+:80
+  
+  gateway:
+    build:
+      context: ./ApiGateway
+      dockerfile: gateway.dockerfile
+    ports:
+      - "5000:80"
+    networks:
+      - app-network
+    depends_on:
+      - storing
+      - analysis
+    environment:
+      - ASPNETCORE_URLS=http://+:80
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  uploads:
+  db:

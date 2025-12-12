@@ -1,0 +1,1 @@
+internal record FileHash(string Value);

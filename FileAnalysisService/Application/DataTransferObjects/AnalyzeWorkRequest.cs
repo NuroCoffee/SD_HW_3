@@ -1,0 +1,1 @@
+internal sealed record AnalyzeWorkRequest(string StudentName, int WorkNum, string FilePath);

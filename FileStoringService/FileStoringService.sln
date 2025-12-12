@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileStoringService", "FileStoringService.csproj", "{FE5F3490-D998-26E9-43A1-EB66E17E3BEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE5F3490-D998-26E9-43A1-EB66E17E3BEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE5F3490-D998-26E9-43A1-EB66E17E3BEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE5F3490-D998-26E9-43A1-EB66E17E3BEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE5F3490-D998-26E9-43A1-EB66E17E3BEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F611318B-396E-4479-BAC0-7E1AAE1E4097}
+	EndGlobalSection
+EndGlobal
